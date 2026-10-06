@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: fea4609669694f04da1c30654b1fedbe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2133778335972030903
+    second: ForgeMenuIcons_0
+  - first:
+      213: -6893551076207548116
+    second: ForgeMenuIcons_1
+  - first:
+      213: 7556524649678865981
+    second: ForgeMenuIcons_2
+  - first:
+      213: -6111802578269513542
+    second: ForgeMenuIcons_3
+  - first:
+      213: -2642555066923435569
+    second: ForgeMenuIcons_4
+  - first:
+      213: -1131518753650199362
+    second: ForgeMenuIcons_5
+  - first:
+      213: -8478198615681961405
+    second: ForgeMenuIcons_6
+  - first:
+      213: 6961989773200134763
+    second: ForgeMenuIcons_7
+  - first:
+      213: 7343740410554920552
+    second: ForgeMenuIcons_8
+  - first:
+      213: -4205513871372905524
+    second: ForgeMenuIcons_9
+  - first:
+      213: 9151929053312372764
+    second: ForgeMenuIcons_10
+  - first:
+      213: -9020999328562865887
+    second: ForgeMenuIcons_11
+  - first:
+      213: -4591696006400524391
+    second: ForgeMenuIcons_12
+  - first:
+      213: 8036081880784564865
+    second: ForgeMenuIcons_13
+  - first:
+      213: -8323824625057528807
+    second: ForgeMenuIcons_14
+  - first:
+      213: 4354855607526972439
+    second: ForgeMenuIcons_15
+  - first:
+      213: 1340232717283825405
+    second: ForgeMenuIcons_16
+  - first:
+      213: -3804068735087172827
+    second: ForgeMenuIcons_17
+  - first:
+      213: 5601863267491114426
+    second: ForgeMenuIcons_18
+  - first:
+      213: 2813459156600098020
+    second: ForgeMenuIcons_19
+  - first:
+      213: -7715612790723446014
+    second: ForgeMenuIcons_20
+  - first:
+      213: 4392007117285000303
+    second: ForgeMenuIcons_21
+  - first:
+      213: 7132475462853284530
+    second: ForgeMenuIcons_22
+  - first:
+      213: 7483318990401825296
+    second: ForgeMenuIcons_23
+  - first:
+      213: 8346760644938375787
+    second: ForgeMenuIcons_24
+  - first:
+      213: 7601385580894942168
+    second: ForgeMenuIcons_25
+  - first:
+      213: 5491210953764865636
+    second: ForgeMenuIcons_26
+  - first:
+      213: -1401876318256810583
+    second: ForgeMenuIcons_27
+  - first:
+      213: 7226218763029392913
+    second: ForgeMenuIcons_28
+  - first:
+      213: -5148491349208355245
+    second: ForgeMenuIcons_29
+  - first:
+      213: 2580435955514862959
+    second: ForgeMenuIcons_30
+  - first:
+      213: 5735892526965840498
+    second: ForgeMenuIcons_31
+  - first:
+      213: 8061542712212657358
+    second: ForgeMenuIcons_32
+  - first:
+      213: -4335809199918814221
+    second: ForgeMenuIcons_33
+  - first:
+      213: 6694078082328729150
+    second: ForgeMenuIcons_34
+  - first:
+      213: 2342526565246891987
+    second: ForgeMenuIcons_35
+  - first:
+      213: -2232917355420530967
+    second: ForgeMenuIcons_36
+  - first:
+      213: 3115145529713868841
+    second: ForgeMenuIcons_37
+  - first:
+      213: 3587175170931509758
+    second: ForgeMenuIcons_38
+  - first:
+      213: 1960110594269595958
+    second: ForgeMenuIcons_39
+  - first:
+      213: -3505355649615426965
+    second: ForgeMenuIcons_40
+  - first:
+      213: -2074702472258375725
+    second: ForgeMenuIcons_41
+  - first:
+      213: 7182307965474567103
+    second: ForgeMenuIcons_42
+  - first:
+      213: -7318253633671628793
+    second: ForgeMenuIcons_43
+  - first:
+      213: -3501866527274084834
+    second: ForgeMenuIcons_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ForgeMenuIcons_0
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1210
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94686fe98eb4362e0800000000000000
+      internalID: -2133778335972030903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_1
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1207
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2923add1df2550a0800000000000000
+      internalID: -6893551076207548116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_2
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 1116
+        width: 60
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d368798f12b2ed860800000000000000
+      internalID: 7556524649678865981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 266
+        width: 447
+        height: 938
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8dde0dfe38e2ba0800000000000000
+      internalID: -6111802578269513542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_4
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1195
+        width: 43
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc9be90ea22c35bd0800000000000000
+      internalID: -2642555066923435569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_5
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 1120
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4bcf740b90c40f0800000000000000
+      internalID: -1131518753650199362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_6
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 1162
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34271194743675a80800000000000000
+      internalID: -8478198615681961405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_7
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1132
+        width: 118
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b621f7100d4fd9060800000000000000
+      internalID: 6961989773200134763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_8
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 636
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86eaecd9ef43ae560800000000000000
+      internalID: 7343740410554920552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_9
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 634
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc317de6a6303a5c0800000000000000
+      internalID: -4205513871372905524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_10
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 640
+        width: 23
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10d2482cfe220f70800000000000000
+      internalID: 9151929053312372764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_11
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 616
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12919fde7e8fec280800000000000000
+      internalID: -9020999328562865887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_12
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 596
+        width: 425
+        height: 505
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99fbaed5fc40740c0800000000000000
+      internalID: -4591696006400524391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_13
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 589
+        width: 49
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182fd12c4e5e58f60800000000000000
+      internalID: 8036081880784564865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_14
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 656
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9140cc2ea95db7c80800000000000000
+      internalID: -8323824625057528807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_15
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 642
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c53ce1a1e8f6c30800000000000000
+      internalID: 4354855607526972439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_16
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 610
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df61f063e86799210800000000000000
+      internalID: 1340232717283825405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_17
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 650
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523a5f7e3ab353bc0800000000000000
+      internalID: -3804068735087172827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_18
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 584
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abded1b36f0ddbd40800000000000000
+      internalID: 5601863267491114426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_19
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 642
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec0833523a6b0720800000000000000
+      internalID: 2813459156600098020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_20
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 626
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20bf770cb03ace490800000000000000
+      internalID: -7715612790723446014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_21
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 610
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6482cc043b83fc30800000000000000
+      internalID: 4392007117285000303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_22
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 608
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b25f8cd4a4abf260800000000000000
+      internalID: 7132475462853284530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_23
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 592
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ae5d339f61ad760800000000000000
+      internalID: 7483318990401825296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_24
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 176
+        width: 401
+        height: 421
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6223c26596a5d370800000000000000
+      internalID: 8346760644938375787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_25
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 632
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3f40679eb8d7960800000000000000
+      internalID: 7601385580894942168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_26
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 513
+        width: 404
+        height: 552
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46683edc443b43c40800000000000000
+      internalID: 5491210953764865636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_27
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 574
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5354f7ae88b8ce0800000000000000
+      internalID: -1401876318256810583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_28
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 586
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e21a7cdafa84460800000000000000
+      internalID: 7226218763029392913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_29
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 562
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ea3415562ec88b0800000000000000
+      internalID: -5148491349208355245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_30
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 546
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6deb1e64dc8fc320800000000000000
+      internalID: 2580435955514862959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_31
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 505
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27add9bfcdbf99f40800000000000000
+      internalID: 5735892526965840498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_32
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 513
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec41317826a50ef60800000000000000
+      internalID: 8061542712212657358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_33
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 495
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fbe7f8318c14d3c0800000000000000
+      internalID: -4335809199918814221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 632
+        height: 494
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e369ee39c8426ec50800000000000000
+      internalID: 6694078082328729150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_35
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 240
+        width: 62
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7f476ff73528020800000000000000
+      internalID: 2342526565246891987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_36
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 178
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e6ca59ee751301e0800000000000000
+      internalID: -2232917355420530967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_37
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 85
+        width: 99
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 920cd32ca583b3b20800000000000000
+      internalID: 3115145529713868841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_38
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 130
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef94972ffc438c130800000000000000
+      internalID: 3587175170931509758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_39
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 79
+        width: 57
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6394beb4336b33b10800000000000000
+      internalID: 1960110594269595958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_40
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 96
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a834ddb997a5fc0800000000000000
+      internalID: -3505355649615426965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_41
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 91
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df2a6ef71d2533e0800000000000000
+      internalID: -2074702472258375725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_42
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 26
+        width: 250
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3f1958a0faca360800000000000000
+      internalID: 7182307965474567103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_43
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 55
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7087acc0817507a90800000000000000
+      internalID: -7318253633671628793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ForgeMenuIcons_44
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 53
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e165ff672fed66fc0800000000000000
+      internalID: -3501866527274084834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ForgeMenuIcons_0: -2133778335972030903
+      ForgeMenuIcons_1: -6893551076207548116
+      ForgeMenuIcons_10: 9151929053312372764
+      ForgeMenuIcons_11: -9020999328562865887
+      ForgeMenuIcons_12: -4591696006400524391
+      ForgeMenuIcons_13: 8036081880784564865
+      ForgeMenuIcons_14: -8323824625057528807
+      ForgeMenuIcons_15: 4354855607526972439
+      ForgeMenuIcons_16: 1340232717283825405
+      ForgeMenuIcons_17: -3804068735087172827
+      ForgeMenuIcons_18: 5601863267491114426
+      ForgeMenuIcons_19: 2813459156600098020
+      ForgeMenuIcons_2: 7556524649678865981
+      ForgeMenuIcons_20: -7715612790723446014
+      ForgeMenuIcons_21: 4392007117285000303
+      ForgeMenuIcons_22: 7132475462853284530
+      ForgeMenuIcons_23: 7483318990401825296
+      ForgeMenuIcons_24: 8346760644938375787
+      ForgeMenuIcons_25: 7601385580894942168
+      ForgeMenuIcons_26: 5491210953764865636
+      ForgeMenuIcons_27: -1401876318256810583
+      ForgeMenuIcons_28: 7226218763029392913
+      ForgeMenuIcons_29: -5148491349208355245
+      ForgeMenuIcons_3: -6111802578269513542
+      ForgeMenuIcons_30: 2580435955514862959
+      ForgeMenuIcons_31: 5735892526965840498
+      ForgeMenuIcons_32: 8061542712212657358
+      ForgeMenuIcons_33: -4335809199918814221
+      ForgeMenuIcons_34: 6694078082328729150
+      ForgeMenuIcons_35: 2342526565246891987
+      ForgeMenuIcons_36: -2232917355420530967
+      ForgeMenuIcons_37: 3115145529713868841
+      ForgeMenuIcons_38: 3587175170931509758
+      ForgeMenuIcons_39: 1960110594269595958
+      ForgeMenuIcons_4: -2642555066923435569
+      ForgeMenuIcons_40: -3505355649615426965
+      ForgeMenuIcons_41: -2074702472258375725
+      ForgeMenuIcons_42: 7182307965474567103
+      ForgeMenuIcons_43: -7318253633671628793
+      ForgeMenuIcons_44: -3501866527274084834
+      ForgeMenuIcons_5: -1131518753650199362
+      ForgeMenuIcons_6: -8478198615681961405
+      ForgeMenuIcons_7: 6961989773200134763
+      ForgeMenuIcons_8: 7343740410554920552
+      ForgeMenuIcons_9: -4205513871372905524
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
