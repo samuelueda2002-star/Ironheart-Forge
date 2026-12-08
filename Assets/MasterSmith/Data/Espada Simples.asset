@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e26f031dc04a6284b9979be46743ee64, type: 3}
+  m_Name: Espada Simples
+  m_EditorClassIdentifier: Assembly-CSharp::MasterSmith.RecipeDataSO
+  weaponName: Espada Simples
+  requiredMetal: {fileID: 11400000, guid: 44b1a198040dea04cbec09cb7b8337ff, type: 2}
+  finalWeaponSprite: {fileID: 1573100623, guid: dd345d370c8717346b0aca162d9811e8, type: 3}
+  requiredHammerHits: 10
+  idealQuenchTime: 3
+  quenchTolerance: 0.4
+  timeLimitSeconds: 120
+  baseGoldReward: 50
+  baseXpReward: 10

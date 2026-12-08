@@ -1,5 +1,6 @@
 using System;
 using System.IO;
+using System.Linq;
 using System.Reflection;
 using TMPro;
 using UnityEditor;
@@ -22,32 +23,59 @@ namespace MasterSmith.Editor
     {
         private const string WorkshopScenePath = "Assets/MasterSmith/Scenes/Workshop.unity";
         private const string ArtFolder = "Assets/MasterSmith/Art/Characters/Blacksmith";
+        private const string LocomotionFolder = ArtFolder + "/LocomotionCorrected";
+        private const string InbetweenFolder = LocomotionFolder + "/Inbetweens";
+        private const string CardinalFolder = ArtFolder + "/LocomotionCardinal/Resources/BlacksmithCardinal";
+        private const int WalkFrameCount = 8;
+        // Mantém cada pose durante 1/8 s, sem alterar a velocidade de deslocação.
+        // Os oito desenhos completam uma caminhada em um segundo.
+        private const float WalkFrameRate = 8f;
         private const string AnimationFolder = "Assets/MasterSmith/Animations/Blacksmith";
         private const string ControllerPath = AnimationFolder + "/Blacksmith.controller";
         private const string IntegrationRootName = "SmithyGameplay";
         private const string PublicProductName = "Ironheart Forge";
+        private const string PlayModeKey = "MasterSmith.SmithyWorkshopIntegrator.PlayMode";
 
         private static bool attemptedThisDomain;
+        private static bool CanEditScenes => !SessionState.GetBool(PlayModeKey, false)
+            && !EditorApplication.isPlaying && !EditorApplication.isPlayingOrWillChangePlaymode
+            && !Application.isPlaying;
 
         static SmithyWorkshopIntegrator()
         {
-            EditorApplication.delayCall += IntegrateWhenReady;
+            EditorApplication.playModeStateChanged += OnPlayModeChanged;
+            ScheduleIntegration();
+        }
+
+        private static void OnPlayModeChanged(PlayModeStateChange state)
+        {
+            // A saída de Play também é uma transição. O bloqueio sobrevive à recarga de scripts.
+            bool editing = state == PlayModeStateChange.EnteredEditMode;
+            SessionState.SetBool(PlayModeKey, !editing);
+            EditorApplication.delayCall -= IntegrateWhenReady;
+            if (editing) ScheduleIntegration();
+        }
+
+        private static void ScheduleIntegration()
+        {
+            EditorApplication.delayCall -= IntegrateWhenReady;
+            if (!attemptedThisDomain && CanEditScenes)
+                EditorApplication.delayCall += IntegrateWhenReady;
         }
 
         private static void IntegrateWhenReady()
         {
-            if (attemptedThisDomain)
+            if (attemptedThisDomain || !CanEditScenes)
             {
                 return;
             }
 
-            if (EditorApplication.isPlayingOrWillChangePlaymode ||
-                EditorApplication.isCompiling || EditorApplication.isUpdating)
+            if (EditorApplication.isCompiling || EditorApplication.isUpdating)
             {
-                EditorApplication.delayCall += IntegrateWhenReady;
+                ScheduleIntegration();
                 return;
             }
-
+ 
             attemptedThisDomain = true;
 
             try
@@ -63,20 +91,38 @@ namespace MasterSmith.Editor
                 }
 
                 EnsureFolder(AnimationFolder);
-                Sprite northWest = ConfigureAndLoadSprite(ArtFolder + "/Blacksmith_NW.png");
-                Sprite northEast = ConfigureAndLoadSprite(ArtFolder + "/Blacksmith_NE.png");
-                Sprite southWest = ConfigureAndLoadSprite(ArtFolder + "/Blacksmith_SW.png");
-                Sprite southEast = ConfigureAndLoadSprite(ArtFolder + "/Blacksmith_SE.png");
 
-                if (northWest == null || northEast == null || southWest == null || southEast == null)
+                Sprite[] northWestFrames = LoadWalkFrames("NW");
+                Sprite[] northEastFrames = LoadWalkFrames("NE");
+                Sprite[] southWestFrames = LoadWalkFrames("SW");
+                Sprite[] southEastFrames = LoadWalkFrames("SE");
+                Sprite[] idleSprites = {
+                    LoadIdleSprite("NW"), LoadIdleSprite("NE"),
+                    LoadIdleSprite("SW"), LoadIdleSprite("SE")
+                };
+
+                if (!HasWalkCycle(northWestFrames) || !HasWalkCycle(northEastFrames) ||
+                    !HasWalkCycle(southWestFrames) || !HasWalkCycle(southEastFrames) ||
+                    idleSprites.Any(sprite => sprite == null))
                 {
-                    Debug.LogError("[Ironheart Forge] Não foi possível importar os quatro sprites do ferreiro.");
+                    Debug.LogError("[Ironheart Forge] A folha precisa de um sprite de repouso e oito frames para cada direção.");
                     return;
                 }
 
                 RuntimeAnimatorController animatorController = BuildAnimator(
-                    northWest, northEast, southWest, southEast);
-                IntegrateScene(animatorController, southEast);
+                    northWestFrames, northEastFrames, southWestFrames, southEastFrames, idleSprites);
+                // A reimportação dos sprites pode ter processado um pedido de Play.
+                if (!CanEditScenes)
+                {
+                    attemptedThisDomain = false;
+                    return;
+                }
+                IntegrateScene(
+                    animatorController,
+                    idleSprites[0],
+                    idleSprites[1],
+                    idleSprites[2],
+                    idleSprites[3]);
                 AssetDatabase.SaveAssets();
                 AssetDatabase.Refresh();
                 Debug.Log("[Ironheart Forge] Integração isométrica da oficina concluída.");
@@ -141,24 +187,76 @@ namespace MasterSmith.Editor
             return AssetDatabase.LoadAssetAtPath<Sprite>(assetPath);
         }
 
-        private static RuntimeAnimatorController BuildAnimator(
-            Sprite northWest,
-            Sprite northEast,
-            Sprite southWest,
-            Sprite southEast)
+        private static Sprite[] LoadWalkFrames(string direction)
         {
-            AnimationClip idleNorthWest = BuildDirectionalClip("Idle_NW", northWest, false);
-            AnimationClip idleNorthEast = BuildDirectionalClip("Idle_NE", northEast, false);
-            AnimationClip idleSouthWest = BuildDirectionalClip("Idle_SW", southWest, false);
-            AnimationClip idleSouthEast = BuildDirectionalClip("Idle_SE", southEast, false);
+            string prefix = "Walk_" + direction + "_";
+            Sprite[] keyframes = LoadDirectionalSprites(direction)
+                .Where(sprite => sprite.name.StartsWith(prefix, StringComparison.Ordinal))
+                .OrderBy(sprite => sprite.name, StringComparer.Ordinal)
+                .ToArray();
+            Sprite[] intermediateFrames = AssetDatabase.LoadAllAssetsAtPath(
+                    InbetweenFolder + "/Blacksmith_" + direction + "_Inbetweens.png")
+                .OfType<Sprite>()
+                .Where(sprite => sprite.name.StartsWith(prefix + "Mid_", StringComparison.Ordinal))
+                .OrderBy(sprite => sprite.name, StringComparer.Ordinal)
+                .ToArray();
+
+            if (keyframes.Length != 4 || intermediateFrames.Length != 4)
+            {
+                return Array.Empty<Sprite>();
+            }
+
+            // K0, M0, K1, M1, K2, M2, K3, M3: inclui a transição que fecha o ciclo.
+            Sprite[] cycle = new Sprite[WalkFrameCount];
+            for (int i = 0; i < keyframes.Length; i++)
+            {
+                cycle[i * 2] = keyframes[i];
+                cycle[i * 2 + 1] = intermediateFrames[i];
+            }
+            return cycle;
+        }
+
+        private static bool HasWalkCycle(Sprite[] frames)
+        {
+            return frames != null && frames.Length == WalkFrameCount &&
+                   frames.All(frame => frame != null) && frames.Distinct().Count() == WalkFrameCount;
+        }
+
+        private static Sprite LoadIdleSprite(string direction)
+        {
+            return LoadDirectionalSprites(direction)
+                .FirstOrDefault(sprite => sprite.name == "Idle_" + direction);
+        }
+
+        private static System.Collections.Generic.IEnumerable<Sprite> LoadDirectionalSprites(string direction)
+        {
+            // Cada vista usa apenas os desenhos selecionados: repouso, dois passos
+            // de Base e os dois passos com apoio oposto de Opposite.
+            string prefix = LocomotionFolder + "/Blacksmith_" + direction;
+            return AssetDatabase.LoadAllAssetsAtPath(prefix + "_Base.png")
+                .Concat(AssetDatabase.LoadAllAssetsAtPath(prefix + "_Opposite.png"))
+                .OfType<Sprite>();
+        }
+
+        private static RuntimeAnimatorController BuildAnimator(
+            Sprite[] northWest,
+            Sprite[] northEast,
+            Sprite[] southWest,
+            Sprite[] southEast,
+            Sprite[] idleSprites)
+        {
+            AnimationClip idleNorthWest = BuildDirectionalClip("Idle_NW", new[] { idleSprites[0] }, false);
+            AnimationClip idleNorthEast = BuildDirectionalClip("Idle_NE", new[] { idleSprites[1] }, false);
+            AnimationClip idleSouthWest = BuildDirectionalClip("Idle_SW", new[] { idleSprites[2] }, false);
+            AnimationClip idleSouthEast = BuildDirectionalClip("Idle_SE", new[] { idleSprites[3] }, false);
             AnimationClip walkNorthWest = BuildDirectionalClip("Walk_NW", northWest, true);
             AnimationClip walkNorthEast = BuildDirectionalClip("Walk_NE", northEast, true);
             AnimationClip walkSouthWest = BuildDirectionalClip("Walk_SW", southWest, true);
             AnimationClip walkSouthEast = BuildDirectionalClip("Walk_SE", southEast, true);
-            AnimationClip heat = BuildInteractionClip("Heat", southEast, InteractionMotion.Pulse);
-            AnimationClip hammer = BuildInteractionClip("Hammer", southEast, InteractionMotion.Hammer);
-            AnimationClip quench = BuildInteractionClip("Quench", southEast, InteractionMotion.Dip);
-            AnimationClip chest = BuildInteractionClip("OpenChest", southEast, InteractionMotion.Reach);
+            AnimationClip heat = BuildInteractionClip("Heat", idleSprites[3], InteractionMotion.Pulse);
+            AnimationClip hammer = BuildInteractionClip("Hammer", idleSprites[3], InteractionMotion.Hammer);
+            AnimationClip quench = BuildInteractionClip("Quench", idleSprites[3], InteractionMotion.Dip);
+            AnimationClip chest = BuildInteractionClip("OpenChest", idleSprites[3], InteractionMotion.Reach);
 
             AnimatorController controller = AssetDatabase.LoadAssetAtPath<AnimatorController>(ControllerPath);
             if (controller == null)
@@ -183,6 +281,7 @@ namespace MasterSmith.Editor
             EnsureState(stateMachine, "Walk_NE", walkNorthEast);
             EnsureState(stateMachine, "Walk_SW", walkSouthWest);
             EnsureState(stateMachine, "Walk_SE", walkSouthEast);
+            EnsureCardinalStates(stateMachine);
             AnimatorState heatState = EnsureState(stateMachine, "Heat", heat);
             AnimatorState hammerState = EnsureState(stateMachine, "Hammer", hammer);
             AnimatorState quenchState = EnsureState(stateMachine, "Quench", quench);
@@ -202,6 +301,29 @@ namespace MasterSmith.Editor
             return controller;
         }
 
+        private static Sprite[] LoadCardinalSprites(string direction)
+        {
+            return AssetDatabase.LoadAllAssetsAtPath(CardinalFolder + "/Blacksmith_" + direction + ".png")
+                .OfType<Sprite>().ToArray();
+        }
+
+        private static void EnsureCardinalStates(AnimatorStateMachine stateMachine)
+        {
+            foreach (string direction in new[] { "N", "E", "S", "W" })
+            {
+                Sprite[] sprites = LoadCardinalSprites(direction);
+                Sprite idle = sprites.FirstOrDefault(sprite => sprite.name == "Idle_" + direction);
+                Sprite[] walk = sprites.Where(sprite => sprite.name.StartsWith("Walk_" + direction + "_", StringComparison.Ordinal))
+                    .OrderBy(sprite => sprite.name, StringComparer.Ordinal).ToArray();
+                if (idle == null || !HasWalkCycle(walk)) continue;
+
+                EnsureState(stateMachine, "Idle_" + direction,
+                    BuildDirectionalClip("Idle_" + direction, new[] { idle }, false));
+                EnsureState(stateMachine, "Walk_" + direction,
+                    BuildDirectionalClip("Walk_" + direction, walk, true));
+            }
+        }
+
         private enum InteractionMotion
         {
             Pulse,
@@ -210,24 +332,20 @@ namespace MasterSmith.Editor
             Reach
         }
 
-        private static AnimationClip BuildDirectionalClip(string name, Sprite sprite, bool walking)
+        private static AnimationClip BuildDirectionalClip(string name, Sprite[] sprites, bool walking)
         {
             string path = AnimationFolder + "/" + name + ".anim";
             AnimationClip clip = LoadOrCreateClip(path);
-            SetSpriteCurve(clip, sprite);
-            clip.frameRate = 12f;
+            // Cada desenho tem o mesmo tempo de exposição, com uma cadência mais calma.
+            clip.frameRate = walking ? WalkFrameRate : 12f;
+            SetSpriteCurve(clip, sprites);
 
-            if (walking)
-            {
-                AnimationCurve bob = new AnimationCurve(
-                    new Keyframe(0f, 0f),
-                    new Keyframe(0.15f, 0.055f),
-                    new Keyframe(0.30f, 0f));
-                AnimationUtility.SetEditorCurve(
-                    clip,
-                    EditorCurveBinding.FloatCurve(string.Empty, typeof(Transform), "m_LocalPosition.y"),
-                    bob);
-            }
+            // Remove a oscilação artificial usada quando havia apenas uma imagem.
+            // Cada passo agora é representado por um frame de sprite verdadeiro.
+            AnimationUtility.SetEditorCurve(
+                clip,
+                EditorCurveBinding.FloatCurve(string.Empty, typeof(Transform), "m_LocalPosition.y"),
+                null);
 
             SetLoopTime(clip, walking);
             EditorUtility.SetDirty(clip);
@@ -238,8 +356,8 @@ namespace MasterSmith.Editor
         {
             string path = AnimationFolder + "/" + name + ".anim";
             AnimationClip clip = LoadOrCreateClip(path);
-            SetSpriteCurve(clip, sprite);
             clip.frameRate = 12f;
+            SetSpriteCurve(clip, new[] { sprite });
 
             string property;
             AnimationCurve curve;
@@ -298,16 +416,29 @@ namespace MasterSmith.Editor
             return clip;
         }
 
-        private static void SetSpriteCurve(AnimationClip clip, Sprite sprite)
+        private static void SetSpriteCurve(AnimationClip clip, Sprite[] sprites)
         {
             EditorCurveBinding binding = EditorCurveBinding.PPtrCurve(
                 string.Empty,
                 typeof(SpriteRenderer),
                 "m_Sprite");
+
+            // A Unity inclui automaticamente o tempo de exposição do último frame.
+            // Loop Time fecha o ciclo; duplicar o primeiro desenho criava uma pausa extra.
+            ObjectReferenceKeyframe[] keyframes = new ObjectReferenceKeyframe[sprites.Length];
+            for (int i = 0; i < sprites.Length; i++)
+            {
+                keyframes[i] = new ObjectReferenceKeyframe
+                {
+                    time = i / clip.frameRate,
+                    value = sprites[i]
+                };
+            }
+
             AnimationUtility.SetObjectReferenceCurve(
                 clip,
                 binding,
-                new[] { new ObjectReferenceKeyframe { time = 0f, value = sprite } });
+                keyframes);
         }
 
         private static void SetLoopTime(AnimationClip clip, bool loop)
@@ -395,7 +526,12 @@ namespace MasterSmith.Editor
             exit.duration = 0.05f;
         }
 
-        private static void IntegrateScene(RuntimeAnimatorController animatorController, Sprite initialSprite)
+        private static void IntegrateScene(
+            RuntimeAnimatorController animatorController,
+            Sprite northWest,
+            Sprite northEast,
+            Sprite southWest,
+            Sprite southEast)
         {
             Scene workshopScene = SceneManager.GetSceneByPath(WorkshopScenePath);
             bool openedAdditively = !workshopScene.IsValid() || !workshopScene.isLoaded;
@@ -428,7 +564,7 @@ namespace MasterSmith.Editor
                 Transform workbench = EnsureChild(integrationRoot.transform, "WorkbenchDepthAnchor");
                 workbench.position = new Vector3(4.15f, 0.15f, 0f);
 
-                GameObject player = EnsurePlayer(integrationRoot.transform, animatorController, initialSprite);
+                GameObject player = EnsurePlayer(integrationRoot.transform, animatorController, southEast);
                 IsometricPlayerController movement = player.GetComponent<IsometricPlayerController>();
                 Animator animator = player.GetComponentInChildren<Animator>();
                 SmithyInteractionSystem interactions = player.GetComponent<SmithyInteractionSystem>();
@@ -441,6 +577,18 @@ namespace MasterSmith.Editor
                 SerializedObject movementSettings = new SerializedObject(movement);
                 movementSettings.FindProperty("animator").objectReferenceValue = animator;
                 movementSettings.FindProperty("playerSpriteRenderer").objectReferenceValue = animator.GetComponent<SpriteRenderer>();
+                movementSettings.FindProperty("northWestSprite").objectReferenceValue = northWest;
+                movementSettings.FindProperty("northEastSprite").objectReferenceValue = northEast;
+                movementSettings.FindProperty("southWestSprite").objectReferenceValue = southWest;
+                movementSettings.FindProperty("southEastSprite").objectReferenceValue = southEast;
+                foreach (var cardinal in new[] { new[] { "N", "northSprite" }, new[] { "E", "eastSprite" },
+                    new[] { "S", "southSprite" }, new[] { "W", "westSprite" } })
+                {
+                    Sprite idle = LoadCardinalSprites(cardinal[0]).FirstOrDefault(sprite => sprite.name == "Idle_" + cardinal[0]);
+                    if (idle != null) movementSettings.FindProperty(cardinal[1]).objectReferenceValue = idle;
+                }
+                // Sprites discretos não se misturam: a orientação muda no mesmo frame.
+                movementSettings.FindProperty("animationTransitionDuration").floatValue = 0f;
                 SerializedProperty depthReferences = movementSettings.FindProperty("depthReferences");
                 depthReferences.arraySize = 4;
                 SetDepthReference(depthReferences.GetArrayElementAtIndex(0), furnace);
@@ -491,9 +639,9 @@ namespace MasterSmith.Editor
 
             CapsuleCollider2D collider = GetOrAdd<CapsuleCollider2D>(player);
             collider.isTrigger = false;
-            collider.direction = CapsuleDirection2D.Vertical;
-            collider.size = new Vector2(0.62f, 0.46f);
-            collider.offset = new Vector2(0f, 0.18f);
+            collider.direction = CapsuleDirection2D.Horizontal;
+            collider.size = new Vector2(0.46f, 0.26f);
+            collider.offset = new Vector2(0f, 0.12f);
 
             GetOrAdd<IsometricPlayerController>(player);
             GetOrAdd<SmithyInteractionSystem>(player);
@@ -503,6 +651,8 @@ namespace MasterSmith.Editor
             visualTransform.localScale = Vector3.one;
             SpriteRenderer renderer = GetOrAdd<SpriteRenderer>(visualTransform.gameObject);
             renderer.sprite = initialSprite;
+            renderer.flipX = false;
+            renderer.flipY = false;
             Animator animator = GetOrAdd<Animator>(visualTransform.gameObject);
             animator.runtimeAnimatorController = animatorController;
             return player;

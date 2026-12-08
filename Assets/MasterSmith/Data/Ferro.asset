@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d366a97c2d7297641b4d852a9f6afc50, type: 3}
+  m_Name: Ferro
+  m_EditorClassIdentifier: Assembly-CSharp::MasterSmith.MetalDataSO
+  metalName: Ferro
+  hotGlowColor: {r: 1, g: 0.45, b: 0.1, a: 1}
+  minIdealTemp: 800
+  maxIdealTemp: 900
+  burnTemp: 1100
+  coolingRate: 15
+  rawBarSprite: {fileID: 2083938908, guid: dd345d370c8717346b0aca162d9811e8, type: 3}
+  heatedBarSprite: {fileID: -1710926812, guid: dd345d370c8717346b0aca162d9811e8, type: 3}
+  forgedBladeSprite: {fileID: 2110867916, guid: dd345d370c8717346b0aca162d9811e8, type: 3}
+  quenchedBladeSprite: {fileID: 562755204, guid: dd345d370c8717346b0aca162d9811e8, type: 3}
+  burnedScrapSprite: {fileID: -1140519695, guid: dd345d370c8717346b0aca162d9811e8, type: 3}

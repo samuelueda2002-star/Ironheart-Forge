@@ -80,19 +80,22 @@ namespace MasterSmith
 
         private static void BuildWorldBackground()
         {
-            Texture2D workshopTexture = Resources.Load<Texture2D>(WorkshopTextureResource);
-            if (workshopTexture == null)
+            Sprite backgroundSprite = SmithyModularWorkshop.LoadRoomSprite();
+            bool modular = backgroundSprite != null;
+            if (!modular)
             {
-                Debug.LogError("[Ironheart Forge] Nao foi possivel carregar Resources/" + WorkshopTextureResource);
-                return;
+                // Mantém a ilustração anterior como recuperação, sem sobrescrever o asset.
+                Texture2D workshopTexture = Resources.Load<Texture2D>(WorkshopTextureResource);
+                if (workshopTexture == null)
+                {
+                    Debug.LogError("[Ironheart Forge] Nao foi possivel carregar Resources/" + WorkshopTextureResource);
+                    return;
+                }
+                workshopTexture.filterMode = FilterMode.Point;
+                backgroundSprite = Sprite.Create(workshopTexture,
+                    new Rect(0f, 0f, workshopTexture.width, workshopTexture.height),
+                    new Vector2(0.5f, 0.5f), 100f);
             }
-
-            workshopTexture.filterMode = FilterMode.Point;
-            Sprite backgroundSprite = Sprite.Create(
-                workshopTexture,
-                new Rect(0f, 0f, workshopTexture.width, workshopTexture.height),
-                new Vector2(0.5f, 0.5f),
-                100f);
 
             GameObject backgroundObject = new GameObject("WorkshopBackground");
             SpriteRenderer renderer = backgroundObject.AddComponent<SpriteRenderer>();
@@ -107,10 +110,12 @@ namespace MasterSmith
 
             float visibleHeight = camera.orthographicSize * 2f;
             float visibleWidth = visibleHeight * camera.aspect;
-            float scale = Mathf.Max(
-                visibleWidth / backgroundSprite.bounds.size.x,
-                visibleHeight / backgroundSprite.bounds.size.y);
+            float scale = modular ? Mathf.Min(visibleWidth / backgroundSprite.bounds.size.x,
+                visibleHeight / backgroundSprite.bounds.size.y) * .94f :
+                Mathf.Max(visibleWidth / backgroundSprite.bounds.size.x, visibleHeight / backgroundSprite.bounds.size.y);
             backgroundObject.transform.localScale = Vector3.one * scale;
+            if (modular) backgroundObject.AddComponent<SmithyModularWorkshop>();
+            else backgroundObject.AddComponent<SmithyWorkshopCollisionMap>();
         }
 
         private void BuildGameplayPanels(Transform canvasTransform)

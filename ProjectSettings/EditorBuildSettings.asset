@@ -14,5 +14,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/MasterSmith/Scenes/ForgeGame.unity
     guid: 7ef39fa5085d9f042b612006d2fa273f
+  - enabled: 1
+    path: Assets/MasterSmith/Scenes/Shop.unity
+    guid: 6704aafdc78be6f46b06ddcadfe9fbf1
+  - enabled: 1
+    path: Assets/MasterSmith/Scenes/GameplayScene.unity
+    guid: ebbfee8f662474b4eaad1b67bbf780af
   m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

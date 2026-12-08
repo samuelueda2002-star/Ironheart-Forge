@@ -1,0 +1,540 @@
+fileFormatVersion: 2
+guid: dd345d370c8717346b0aca162d9811e8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6949493908821125545
+    second: FerroEtapas_0
+  - first:
+      213: -8119059697123221519
+    second: FerroEtapas_1
+  - first:
+      213: 5953538259946809552
+    second: FerroEtapas_2
+  - first:
+      213: -7083418674054264469
+    second: FerroEtapas_3
+  - first:
+      213: -416511520624907565
+    second: FerroEtapas_4
+  - first:
+      213: -2299644928479622987
+    second: FerroEtapas_5
+  - first:
+      213: 7403816922085692092
+    second: FerroEtapas_6
+  - first:
+      213: -5701099662582167718
+    second: FerroEtapas_7
+  - first:
+      213: -6246753243235535055
+    second: FerroEtapas_8
+  - first:
+      213: 8270119015764146848
+    second: FerroEtapas_9
+  - first:
+      213: 5374980474835619219
+    second: FerroEtapas_10
+  - first:
+      213: -1225747404309895984
+    second: FerroEtapas_11
+  - first:
+      213: -2615212500364099502
+    second: FerroEtapas_12
+  - first:
+      213: -3385768730843130978
+    second: FerroEtapas_13
+  - first:
+      213: -1969143337958957565
+    second: FerroEtapas_14
+  - first:
+      213: -2259477405770355862
+    second: FerroEtapas_15
+  - first:
+      213: -5587753277843274488
+    second: FerroEtapas_16
+  - first:
+      213: -3135356057742829027
+    second: FerroEtapas_17
+  - first:
+      213: -111151755594775250
+    second: FerroEtapas_18
+  - first:
+      213: 8711870489938550672
+    second: FerroEtapas_19
+  - first:
+      213: 3577138792280817508
+    second: FerroEtapas_20
+  - first:
+      213: 1553589327097254475
+    second: FerroEtapas_21
+  - first:
+      213: -8058902068205156186
+    second: FerroEtapas_22
+  - first:
+      213: 5355296765179440072
+    second: FerroEtapas_23
+  - first:
+      213: -4716912510076426791
+    second: FerroEtapas_24
+  - first:
+      213: 2049189714870636361
+    second: FerroEtapas_25
+  - first:
+      213: -3538727104947925525
+    second: FerroEtapas_26
+  - first:
+      213: -1484648551201081808
+    second: FerroEtapas_27
+  - first:
+      213: -7211389846816791358
+    second: FerroEtapas_28
+  - first:
+      213: 6375799373156316151
+    second: FerroEtapas_29
+  - first:
+      213: -3557039323967376842
+    second: FerroEtapas_30
+  - first:
+      213: 520527744729436581
+    second: FerroEtapas_31
+  - first:
+      213: -860039257473731917
+    second: FerroEtapas_32
+  - first:
+      213: -1873546596117727739
+    second: FerroEtapas_33
+  - first:
+      213: -2640618324665572228
+    second: FerroEtapas_34
+  - first:
+      213: -200570477886832750
+    second: FerroEtapas_35
+  - first:
+      213: 5929152722117802000
+    second: FerroEtapas_36
+  - first:
+      213: 3294642140182729342
+    second: FerroEtapas_37
+  - first:
+      213: -5548183639479140314
+    second: FerroEtapas_38
+  - first:
+      213: 6619197667799804061
+    second: FerroEtapas_39
+  - first:
+      213: 8308053278717930416
+    second: FerroEtapas_40
+  - first:
+      213: 8672934497970539727
+    second: FerroEtapas_41
+  - first:
+      213: 1365019540777569607
+    second: FerroEtapas_42
+  - first:
+      213: -8433701913260494542
+    second: FerroEtapas_43
+  - first:
+      213: -8177032736608638315
+    second: FerroEtapas_44
+  - first:
+      213: -2313672584837808387
+    second: FerroEtapas_45
+  - first:
+      213: -6417633421327401673
+    second: FerroEtapas_46
+  - first:
+      213: 3991655064066953541
+    second: FerroEtapas_47
+  - first:
+      213: 3651392707805188808
+    second: FerroEtapas_48
+  - first:
+      213: -4588465853649094351
+    second: FerroEtapas_49
+  - first:
+      213: 7979191930206279264
+    second: FerroEtapas_50
+  - first:
+      213: 9008078138458592937
+    second: FerroEtapas_51
+  - first:
+      213: 7558438411509569669
+    second: FerroEtapas_52
+  - first:
+      213: 1422804069459354068
+    second: FerroEtapas_53
+  - first:
+      213: -2185152214456086668
+    second: FerroEtapas_54
+  - first:
+      213: -5804546414130940689
+    second: FerroEtapas_55
+  - first:
+      213: 690296829081900302
+    second: FerroEtapas_56
+  - first:
+      213: 3071408734514053615
+    second: FerroEtapas_57
+  - first:
+      213: -7954252823991984752
+    second: FerroEtapas_58
+  - first:
+      213: 2294304704320698325
+    second: FerroEtapas_59
+  - first:
+      213: -7479355976830658690
+    second: FerroEtapas_60
+  - first:
+      213: 3387861281826507076
+    second: FerroEtapas_61
+  - first:
+      213: -2015561962484836041
+    second: FerroEtapas_62
+  - first:
+      213: 5137310948477897589
+    second: FerroEtapas_63
+  - first:
+      213: 5987557295671813510
+    second: FerroEtapas_64
+  - first:
+      213: -5547669038263708400
+    second: FerroEtapas_65
+  - first:
+      213: -4472620003100873825
+    second: FerroEtapas_66
+  - first:
+      213: -23967329793618658
+    second: FerroEtapas_67
+  - first:
+      213: -4555003324316990825
+    second: FerroEtapas_68
+  - first:
+      213: 4492957205182024658
+    second: FerroEtapas_69
+  - first:
+      213: 8291297272087805215
+    second: FerroEtapas_70
+  - first:
+      213: -2567241455956371411
+    second: FerroEtapas_71
+  - first:
+      213: 6329790605816005538
+    second: FerroEtapas_72
+  - first:
+      213: 143418315417311363
+    second: FerroEtapas_73
+  - first:
+      213: 1246522245705772367
+    second: FerroEtapas_74
+  - first:
+      213: -5553343250536889151
+    second: FerroEtapas_75
+  - first:
+      213: 989522584876165427
+    second: FerroEtapas_76
+  - first:
+      213: -732637633272469104
+    second: FerroEtapas_77
+  - first:
+      213: 8886480655043683221
+    second: FerroEtapas_78
+  - first:
+      213: -9074621746184807394
+    second: FerroEtapas_79
+  - first:
+      213: 10892651355101634
+    second: FerroEtapas_80
+  - first:
+      213: -1537051896953474408
+    second: FerroEtapas_81
+  - first:
+      213: -8176295976791610481
+    second: FerroEtapas_82
+  - first:
+      213: -9034247598793027009
+    second: FerroEtapas_83
+  - first:
+      213: -1930855522963040144
+    second: FerroEtapas_84
+  - first:
+      213: -4171732994511593519
+    second: FerroEtapas_85
+  - first:
+      213: 8413480502477807002
+    second: FerroEtapas_86
+  - first:
+      213: -3596146090213782020
+    second: FerroEtapas_87
+  - first:
+      213: 8959905979939966485
+    second: FerroEtapas_88
+  - first:
+      213: -945764916525553841
+    second: FerroEtapas_89
+  - first:
+      213: 3007973837209167495
+    second: FerroEtapas_90
+  - first:
+      213: -5721979845835073505
+    second: FerroEtapas_91
+  - first:
+      213: -6094240254552804579
+    second: FerroEtapas_92
+  - first:
+      213: 4041559104188611486
+    second: FerroEtapas_93
+  - first:
+      213: -5135301039801949947
+    second: FerroEtapas_94
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 600
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ferro_Barra
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ea4b22ef67ecde45b13f99efb97a8bd
+      internalID: 2083938908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferro_BarraQuente
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05b18f72888343b4db09021e5e5d3318
+      internalID: -1710926812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferro_LaminaForjada
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dd7ba5ebe5c5e648a6960914c417611
+      internalID: 2110867916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferro_LaminaTemperada
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9053b6dcf36e58b4bb2868771afeb767
+      internalID: 562755204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ferro_Sucata
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e9999cf7cf876740b6b09a677f05042
+      internalID: -1140519695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EspadaSimples
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 512
+        height: 512
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24d6ca0852dce17418c305885861cce3
+      internalID: 1573100623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: be7a4b624c9abb440b01f72d26003aff
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EspadaSimples: 1573100623
+      Ferro_Barra: 2083938908
+      Ferro_BarraQuente: -1710926812
+      Ferro_LaminaForjada: 2110867916
+      Ferro_LaminaTemperada: 562755204
+      Ferro_Sucata: -1140519695
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,352 @@
+fileFormatVersion: 2
+guid: ea4a9d2371077034f84a3a983c08818d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7486990342789270383
+    second: CaixaELixeira_0
+  - first:
+      213: -569930508739818593
+    second: CaixaELixeira_1
+  - first:
+      213: 7132103744307281324
+    second: CaixaELixeira_2
+  - first:
+      213: 7303172648373041175
+    second: CaixaELixeira_3
+  - first:
+      213: -3942141801451057648
+    second: CaixaELixeira_4
+  - first:
+      213: 6837285659482881195
+    second: CaixaELixeira_5
+  - first:
+      213: 1087735647816362302
+    second: CaixaELixeira_6
+  - first:
+      213: -4455394406055444018
+    second: CaixaELixeira_7
+  - first:
+      213: 7117459463299715901
+    second: CaixaELixeira_8
+  - first:
+      213: 8229834507869325630
+    second: CaixaELixeira_9
+  - first:
+      213: 4981202598246127227
+    second: CaixaELixeira_10
+  - first:
+      213: -1855397357693941594
+    second: CaixaELixeira_11
+  - first:
+      213: 250456032939367371
+    second: CaixaELixeira_12
+  - first:
+      213: 2715996011185400424
+    second: CaixaELixeira_13
+  - first:
+      213: 1617015367793574850
+    second: CaixaELixeira_14
+  - first:
+      213: -1547535166865479525
+    second: CaixaELixeira_15
+  - first:
+      213: 5977161334070324985
+    second: CaixaELixeira_16
+  - first:
+      213: -7397641137775381669
+    second: CaixaELixeira_17
+  - first:
+      213: -7614554695137946177
+    second: CaixaELixeira_18
+  - first:
+      213: -8048930664854295577
+    second: CaixaELixeira_19
+  - first:
+      213: 8111922448136745286
+    second: CaixaELixeira_20
+  - first:
+      213: -3329672935878819105
+    second: CaixaELixeira_21
+  - first:
+      213: 8799927617662974793
+    second: CaixaELixeira_22
+  - first:
+      213: 5332093570741741183
+    second: CaixaELixeira_23
+  - first:
+      213: -2371435931257455925
+    second: CaixaELixeira_24
+  - first:
+      213: 1755868587737219420
+    second: CaixaELixeira_25
+  - first:
+      213: -5298621623602840564
+    second: CaixaELixeira_26
+  - first:
+      213: -8034162406737251804
+    second: CaixaELixeira_27
+  - first:
+      213: -6691994797766620436
+    second: CaixaELixeira_28
+  - first:
+      213: 8774441888197036109
+    second: CaixaELixeira_29
+  - first:
+      213: 6344889843213818269
+    second: CaixaELixeira_30
+  - first:
+      213: 118943705679189361
+    second: CaixaELixeira_31
+  - first:
+      213: -756807319418376990
+    second: CaixaELixeira_32
+  - first:
+      213: 5896026199972168026
+    second: CaixaELixeira_33
+  - first:
+      213: -360709436369084520
+    second: CaixaELixeira_34
+  - first:
+      213: -1657112165202119542
+    second: CaixaELixeira_35
+  - first:
+      213: -4266542374537026107
+    second: CaixaELixeira_36
+  - first:
+      213: 4213174443141170601
+    second: CaixaELixeira_37
+  - first:
+      213: -4272792531438998823
+    second: CaixaELixeira_38
+  - first:
+      213: -3118294259374642452
+    second: CaixaELixeira_39
+  - first:
+      213: 4098012495803165943
+    second: CaixaELixeira_40
+  - first:
+      213: -1390377327773239033
+    second: CaixaELixeira_41
+  - first:
+      213: -7988358487717947590
+    second: CaixaELixeira_42
+  - first:
+      213: 7273690077033178724
+    second: CaixaELixeira_43
+  - first:
+      213: 8782212700240954454
+    second: CaixaELixeira_44
+  - first:
+      213: 922918380137644391
+    second: CaixaELixeira_45
+  - first:
+      213: -5651827976598058285
+    second: CaixaELixeira_46
+  - first:
+      213: -3654847325505353898
+    second: CaixaELixeira_47
+  - first:
+      213: 8499082834979203973
+    second: CaixaELixeira_48
+  - first:
+      213: 6670129797030056439
+    second: CaixaELixeira_49
+  - first:
+      213: -1414511374570953075
+    second: CaixaELixeira_50
+  - first:
+      213: -2492622036923956021
+    second: CaixaELixeira_51
+  - first:
+      213: 8920680930964184205
+    second: CaixaELixeira_52
+  - first:
+      213: -3626949955257605635
+    second: CaixaELixeira_53
+  - first:
+      213: -5303812668306693636
+    second: CaixaELixeira_54
+  - first:
+      213: -5786008081127898302
+    second: CaixaELixeira_55
+  - first:
+      213: -7653636200845482298
+    second: CaixaELixeira_56
+  - first:
+      213: 8960006002191978645
+    second: CaixaELixeira_57
+  - first:
+      213: -2578215844814444108
+    second: CaixaELixeira_58
+  - first:
+      213: 2305841295032215466
+    second: CaixaELixeira_59
+  - first:
+      213: 1698865560023112077
+    second: CaixaELixeira_60
+  - first:
+      213: 7771735939987390481
+    second: CaixaELixeira_61
+  - first:
+      213: -2707345944708589047
+    second: CaixaELixeira_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 365
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CaixaDeMaterial
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 887
+        height: 887
+      alignment: 9
+      pivot: {x: 0.5, y: 0.075}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a40440a16a6273140b3dc5aca66e9ce6
+      internalID: 503757886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lixeira
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 0
+        width: 887
+        height: 887
+      alignment: 9
+      pivot: {x: 0.5, y: 0.075}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7f1d282d2569104fb841f301804874a
+      internalID: 49967403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 3461259d185f44343ae0f5583846c859
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CaixaDeMaterial: 503757886
+      Lixeira: 49967403
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

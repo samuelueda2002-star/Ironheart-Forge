@@ -29,7 +29,7 @@ namespace MasterSmith
         private const string ResolutionKey = "MasterSmith.Resolution";
 
         [Header("Scene Loading")]
-        [SerializeField] private string workshopSceneName = "Workshop";
+        [SerializeField] private string workshopSceneName = MainMenuController.GameplaySceneName;
         [SerializeField, Min(0.1f)] private float fadeDuration = 0.55f;
         [SerializeField, Min(0f)] private float minimumLoadingTime = 0.35f;
         [SerializeField] private CanvasGroup fadeCanvasGroup;
@@ -233,6 +233,12 @@ namespace MasterSmith
             if (fadeCanvasGroup != null)
             {
                 yield return FadeCanvas(fadeCanvasGroup.alpha, 1f, fadeDuration, true);
+            }
+
+            if (sceneName == MainMenuController.GameplaySceneName)
+            {
+                MainMenuController.LoadGameplayScene();
+                yield break;
             }
 
             float loadingStartedAt = Time.unscaledTime;

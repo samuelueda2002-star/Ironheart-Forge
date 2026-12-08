@@ -247,6 +247,9 @@ namespace MasterSmith
 
             Object.DontDestroyOnLoad(musicObject);
             EnsureSingleAudioListener(musicObject);
+            // A música do menu persiste quando a câmera da oficina entra na cena.
+            SceneManager.sceneLoaded -= OnSceneLoaded;
+            SceneManager.sceneLoaded += OnSceneLoaded;
 
             AudioSource source = musicObject.GetComponent<AudioSource>();
             if (source != null)
@@ -272,6 +275,12 @@ namespace MasterSmith
             source.Play();
         }
 
+        private static void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+        {
+            var host = GameObject.Find("MasterSmithMusic");
+            if (host != null) EnsureSingleAudioListener(host);
+        }
+
         /// <summary>
         /// Mantem um unico AudioListener persistente entre todas as cenas.
         /// Listeners encontrados em cameras ou objetos antigos sao desativados
@@ -287,9 +296,7 @@ namespace MasterSmith
 
             primaryListener.enabled = true;
 
-            AudioListener[] listeners = Object.FindObjectsByType<AudioListener>(
-                FindObjectsInactive.Include,
-                FindObjectsSortMode.None);
+            AudioListener[] listeners = Object.FindObjectsByType<AudioListener>(FindObjectsInactive.Include);
 
             foreach (AudioListener listener in listeners)
             {
@@ -331,7 +338,14 @@ namespace MasterSmith
 
     public sealed class MainMenuController : MonoBehaviour
     {
+        internal const string GameplaySceneName = "GameplayScene";
+        private const string GameTitle = "IronHeart Forge";
         private MainMenuManager menuManager;
+
+        internal static void LoadGameplayScene()
+        {
+            SceneManager.LoadScene(GameplaySceneName, LoadSceneMode.Single);
+        }
 
         private void Awake()
         {
@@ -391,14 +405,14 @@ namespace MasterSmith
                     new Vector2(0.415f, 0.91f),
                     Vector2.zero,
                     Vector2.zero,
-                    "IRONHEART\nFORGE",
+                    GameTitle,
                     54f,
                     MasterSmithTheme.Gold,
                     TMPro.TextAlignmentOptions.Center);
                 fallbackTitle.fontStyle = TMPro.FontStyles.Bold;
             }
 
-            UnityEngine.UI.Button playButton = CreateMenuButton(canvas.transform, "PlayButton", "JOGAR", 0.52f, MasterSmithTheme.Ember);
+            UnityEngine.UI.Button playButton = CreateMenuButton(canvas.transform, "PlayButton", "Start", 0.52f, MasterSmithTheme.Ember);
             UnityEngine.UI.Button continueButton = CreateMenuButton(canvas.transform, "ContinueButton", "CONTINUAR", 0.43f, new Color32(86, 57, 44, 255));
             UnityEngine.UI.Button optionsButton = CreateMenuButton(canvas.transform, "OptionsButton", "OPÇÕES", 0.34f, new Color32(86, 57, 44, 255));
             UnityEngine.UI.Button creditsButton = CreateMenuButton(canvas.transform, "CreditsButton", "CRÉDITOS", 0.25f, new Color32(86, 57, 44, 255));
@@ -407,7 +421,7 @@ namespace MasterSmith
             MasterSmithUI.CreateText(
                 "Version", canvas.transform, new Vector2(0.025f, 0.025f), new Vector2(0.3f, 0.075f),
                 Vector2.zero, Vector2.zero,
-                "IRONHEART FORGE  •  v0.1.0",
+                GameTitle + "  •  v0.1.0",
                 16f, MasterSmithTheme.Muted, TMPro.TextAlignmentOptions.Left);
 
             UnityEngine.UI.Slider masterSlider;
